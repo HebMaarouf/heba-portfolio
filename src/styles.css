@@ -311,6 +311,39 @@ p {
    font-style: italic;
 }
 
+/* Articles */
+.articles {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   display: grid;
+   gap: 1rem;
+   grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+}
+
+.article {
+   display: flex;
+   flex-direction: column;
+   gap: 0.4rem;
+   height: 100%;
+   color: var(--text);
+}
+
+.article:hover {
+   border-color: var(--accent);
+   text-decoration: none;
+}
+
+.article__meta {
+   font-size: 0.8rem;
+   color: var(--muted);
+}
+
+.article__title {
+   font-weight: 600;
+   line-height: 1.35;
+}
+
 .contact {
    text-align: left;
    padding-bottom: 4rem;

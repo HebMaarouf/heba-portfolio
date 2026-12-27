@@ -1,9 +1,10 @@
 import type { Project } from './data';
-import { certificates, education, experience, languages, profile, projects, skills } from './data';
+import { articles, certificates, education, experience, languages, mediumProfile, profile, projects, skills } from './data';
 
 const nav = [
    { id: 'about', label: 'About' },
    { id: 'projects', label: 'Projects' },
+   { id: 'articles', label: 'Articles' },
    { id: 'experience', label: 'Experience' },
    { id: 'skills', label: 'Skills' },
    { id: 'contact', label: 'Contact' },
@@ -108,6 +109,28 @@ export default function App() {
                      <ProjectCard key={p.name} project={p} />
                   ))}
                </div>
+            </section>
+
+            <section id="articles" className="wrap section">
+               <h2>Articles</h2>
+               <p className="lead">I write about React, state management and web security on Medium.</p>
+               <ul className="articles">
+                  {articles.map((a) => (
+                     <li key={a.href}>
+                        <a className="card article" href={a.href} target="_blank" rel="noreferrer">
+                           <span className="article__meta">
+                              {a.topic} · {a.date}
+                           </span>
+                           <span className="article__title">{a.title}</span>
+                        </a>
+                     </li>
+                  ))}
+               </ul>
+               <p className="links">
+                  <a href={mediumProfile} target="_blank" rel="noreferrer">
+                     All articles on Medium →
+                  </a>
+               </p>
             </section>
 
             <section id="experience" className="wrap section">

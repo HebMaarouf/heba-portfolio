@@ -94,6 +94,50 @@ export const projects: Project[] = [
    },
 ];
 
+export const mediumProfile = 'https://medium.com/@hebamohsenmaarouf';
+
+export type Article = { title: string; date: string; topic: string; href: string };
+
+// Frontend-focused picks from Medium (newest first). Full list on the Medium profile.
+export const articles: Article[] = [
+   {
+      title: 'Getting Tokens Out of the Browser: What I Learned Moving Our App to a BFF',
+      date: 'Dec 2026',
+      topic: 'Web security · OAuth',
+      href: 'https://medium.com/@hebamohsenmaarouf/getting-tokens-out-of-the-browser-what-i-learned-moving-our-app-to-a-bff-f2caff841e99',
+   },
+   {
+      title: 'Mastering Material React Table (MRT): A Comprehensive Guide with Code Examples',
+      date: 'Mar 2025',
+      topic: 'React · MUI',
+      href: 'https://medium.com/@hebamohsenmaarouf/mastering-material-react-table-mrt-a-comprehensive-guide-with-code-examples-3a1064d5fe27',
+   },
+   {
+      title: 'Streamlining Server State with React Query',
+      date: 'Nov 2024',
+      topic: 'React Query',
+      href: 'https://medium.com/@hebamohsenmaarouf/streamlining-server-state-with-react-query-b4411a99677b',
+   },
+   {
+      title: 'Global State Management in React',
+      date: 'Nov 2024',
+      topic: 'Redux',
+      href: 'https://medium.com/@hebamohsenmaarouf/global-state-management-in-react-js-a3dda25847cf',
+   },
+   {
+      title: 'React Patterns for Code Reusability: HOCs, Render Props and Custom Hooks',
+      date: 'Oct 2024',
+      topic: 'React patterns',
+      href: 'https://medium.com/@hebamohsenmaarouf/react-patterns-for-code-reusability-a-guide-to-hocs-render-props-and-custom-hooks-df326c5690ec',
+   },
+   {
+      title: 'Mastering Advanced React Hooks: useRef, useReducer, useCallback and useMemo',
+      date: 'Oct 2024',
+      topic: 'React hooks',
+      href: 'https://medium.com/@hebamohsenmaarouf/mastering-advanced-react-hooks-useref-usereducer-usecallback-and-usememo-a80248c43635',
+   },
+];
+
 export const experience = [
    {
       company: 'Titan Tech',
