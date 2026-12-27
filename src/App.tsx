@@ -182,7 +182,7 @@ export default function App() {
 
             <section id="contact" className="wrap section contact">
                <h2>Let’s work together</h2>
-               <p className="lead">I’m open to remote frontend roles and freelance projects in React, TypeScript and Flutter.</p>
+               <p className="lead">I’m open to full-time frontend roles, on-site or remote, and to freelance projects in React, TypeScript and Flutter.</p>
                <div className="actions">
                   <a className="btn btn--primary" href={`mailto:${profile.email}`}>
                      {profile.email}
