@@ -49,6 +49,26 @@ export const projects: Project[] = [
       ],
    },
    {
+      name: 'Approvals Inbox',
+      kind: 'Open-source demo · Requests and approvals dashboard',
+      description:
+         'Employees submit leave, purchase, expense and travel requests; managers approve or reject them, and Finance approves large amounts. 10,000 requests, in Arabic or English, with a mock API that runs in the browser.',
+      highlights: [
+         'Server-side paging, sorting and filtering over 10,000 rows with Material React Table and TanStack Query; search, filters and sort live in the URL, so any view can be bookmarked or shared.',
+         'Optimistic approvals: the screen updates instantly using the same workflow rules the server runs, and every cached list rolls back with a clear message if the server refuses.',
+         'Role-based access for employee, manager and Finance accounts, with a multi-step approval flow, bulk approve and saved views.',
+         'Live updates through a small connection interface that a SignalR hub or WebSocket would implement; new requests refresh the lists and notify managers.',
+         'Full Arabic right-to-left interface with correct plural forms, light and dark themes, unit tests with Vitest and a CI deploy to GitHub Pages.',
+      ],
+      stack: ['React 19', 'TypeScript', 'Material UI', 'TanStack Query', 'Material React Table', 'MSW', 'Vitest'],
+      screenshots: ['./images/approvals-inbox.jpg', './images/approvals-inbox-ar.jpg'],
+      wideScreenshots: true,
+      links: [
+         { label: 'Live demo', href: 'https://hebmaarouf.github.io/approvals-inbox/' },
+         { label: 'Source on GitHub', href: 'https://github.com/HebMaarouf/approvals-inbox' },
+      ],
+   },
+   {
       name: 'nSign',
       kind: 'E-signature platform',
       description:
