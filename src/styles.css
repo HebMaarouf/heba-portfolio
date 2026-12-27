@@ -298,9 +298,18 @@ p {
    border: 1px solid var(--border);
 }
 
+/* Desktop screenshots: one full-width image at a time, swiped or scrolled sideways. */
+.shots--wide {
+   scroll-snap-type: x mandatory;
+}
+
 .shots--wide img {
+   flex: 0 0 100%;
    width: 100%;
    height: auto;
+   object-fit: contain;
+   align-self: flex-start;
+   scroll-snap-align: start;
 }
 
 .links {

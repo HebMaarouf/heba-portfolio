@@ -32,15 +32,16 @@ export const projects: Project[] = [
       name: 'Sign Studio',
       kind: 'Open-source demo · PDF signing in the browser',
       description:
-         'Open any PDF, place fields for several signers, sign them, and download the signed file. Everything runs in the browser.',
+         'Open any PDF, place fields for several signers, sign them, and download the signed file, in Arabic or English. Everything runs in the browser.',
       highlights: [
          'Field positions stored as normalized page coordinates, so they never drift with zoom and export precisely into the PDF.',
          'Redux Toolkit state with undo/redo history; drag and resize update the store once per move to stay smooth.',
          'pdf.js renders pages lazily as they scroll into view; pdf-lib writes signatures, dates, text and checkboxes into the original file.',
+         'Full Arabic interface with a right-to-left layout and a language switch; Arabic names, dates and calligraphy signatures are written correctly into the PDF, while the page itself is never mirrored.',
          'Draw or type a signature, guided signing with progress, keyboard shortcuts, unit tests with Vitest and a CI deploy to GitHub Pages.',
       ],
-      stack: ['React 19', 'TypeScript', 'Redux Toolkit', 'pdf.js', 'pdf-lib', 'Vitest'],
-      screenshots: ['./images/sign-studio.jpg'],
+      stack: ['React 19', 'TypeScript', 'Redux Toolkit', 'pdf.js', 'pdf-lib', 'i18n / RTL', 'Vitest'],
+      screenshots: ['./images/sign-studio.jpg', './images/sign-studio-ar.jpg'],
       wideScreenshots: true,
       links: [
          { label: 'Live demo', href: 'https://hebmaarouf.github.io/pdf-sign-studio/' },
