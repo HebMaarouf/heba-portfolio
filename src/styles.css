@@ -298,6 +298,11 @@ p {
    border: 1px solid var(--border);
 }
 
+.shots--wide img {
+   width: 100%;
+   height: auto;
+}
+
 .links {
    margin: 1rem 0 0;
    display: flex;

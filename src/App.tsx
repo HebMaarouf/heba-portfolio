@@ -27,7 +27,7 @@ function ProjectCard({ project }: { project: Project }) {
             ))}
          </ul>
          {project.screenshots && project.screenshots.length > 0 && (
-            <div className="shots">
+            <div className={`shots${project.wideScreenshots ? ' shots--wide' : ''}`}>
                {project.screenshots.map((src, i) => (
                   <img key={src} src={src} alt={`${project.name} screen ${i + 1}`} loading="lazy" />
                ))}

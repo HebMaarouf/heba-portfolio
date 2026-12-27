@@ -21,11 +21,32 @@ export type Project = {
    stack: string[];
    image?: string;
    screenshots?: string[];
+   /** Desktop screenshots: shown full width instead of as phone-height images. */
+   wideScreenshots?: boolean;
    links?: { label: string; href: string }[];
    note?: string;
 };
 
 export const projects: Project[] = [
+   {
+      name: 'Sign Studio',
+      kind: 'Open-source demo · PDF signing in the browser',
+      description:
+         'Open any PDF, place fields for several signers, sign them, and download the signed file. Everything runs in the browser.',
+      highlights: [
+         'Field positions stored as normalized page coordinates, so they never drift with zoom and export precisely into the PDF.',
+         'Redux Toolkit state with undo/redo history; drag and resize update the store once per move to stay smooth.',
+         'pdf.js renders pages lazily as they scroll into view; pdf-lib writes signatures, dates, text and checkboxes into the original file.',
+         'Draw or type a signature, guided signing with progress, keyboard shortcuts, unit tests with Vitest and a CI deploy to GitHub Pages.',
+      ],
+      stack: ['React 19', 'TypeScript', 'Redux Toolkit', 'pdf.js', 'pdf-lib', 'Vitest'],
+      screenshots: ['./images/sign-studio.jpg'],
+      wideScreenshots: true,
+      links: [
+         { label: 'Live demo', href: 'https://hebmaarouf.github.io/pdf-sign-studio/' },
+         { label: 'Source on GitHub', href: 'https://github.com/HebMaarouf/pdf-sign-studio' },
+      ],
+   },
    {
       name: 'nSign',
       kind: 'E-signature platform',
