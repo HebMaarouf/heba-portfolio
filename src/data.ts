@@ -171,6 +171,6 @@ export const education = [
    { school: 'Syrian Virtual University', degree: 'Master of Business Administration (MBA)', period: 'In progress' },
 ];
 
-export const certificates = ['Agile Methodologies — PMI', 'Front-end Development — Coursera'];
+export const certificates = ['Claude Code 101 — Anthropic (Claude Academy)', 'Agile Methodologies — PMI', 'Front-end Development — Coursera'];
 
 export const languages = ['Arabic — native', 'English — very good'];
