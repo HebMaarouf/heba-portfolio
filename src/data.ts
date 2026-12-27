@@ -4,7 +4,7 @@ export const profile = {
    name: 'Heba Maarouf',
    title: 'Software Engineer · Frontend Developer',
    location: 'Damascus, Syria',
-   availability: 'Open to new opportunities: on-site or remote',
+   availability: 'Currently building enterprise apps at Titan Tech',
    summary:
       'Frontend developer with 3+ years of experience building scalable, high-performance web applications with React and TypeScript. I design reusable component architectures, manage complex state with Redux Toolkit and React Query, and build responsive, accessible interfaces with Material UI. I also build cross-platform mobile apps with Flutter.',
    email: 'hebamohsenmaarouf@gmail.com',
